@@ -6,7 +6,7 @@ This was a request from a STM32 user needing some help. This project gives you a
 When parsing the CAN messages, you have the option to manipulate the data and pass the data through to the other CAN bus side. 
 
 ## Disclaimer!
-This has not been tested in an actual CAN bus environment and I also don't have this particular STM32H750 development board. This was quickly coded and may have some bugs. This project did however compile with no errors. I no longer have access to a FDCAN bus analyzer so I can't test FD format reliability but Classis format should work fine. 
+This has not been tested in an actual CAN bus environment and I also don't have this particular STM32H750 development board. This was quickly coded and may have some bugs. This project did however compile with no errors. I no longer have access to a FDCAN bus analyzer so I can't test FD format reliability but Classic CAN format should work fine. 
 
 ## Enable FIFO Interrupts
 Be sure to enable the FIFO interrupts for each FDCAN peripheral 
